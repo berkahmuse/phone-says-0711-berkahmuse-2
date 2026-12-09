@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""A tired handset files its one-line resignation."""
+"""A tired handset files its one-line resignation.
+Assembles the shift log into a single line.
+Writes that line unchanged to entry.txt."""
 
 import os
 from pathlib import Path
